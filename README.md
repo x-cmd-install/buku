@@ -14,13 +14,13 @@ x install buku
 
 ## Code insight
 
-Total: **33,290** lines of code across **87** files in the top 5 languages.
+Total: **33,304** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,114 | 663 | 1,975 | 27 |
+| Python | 12,115 | 663 | 1,975 | 27 |
 | JavaScript | 10,274 | 2,118 | 2,152 | 8 |
-| Yaml | 9,609 | 48 | 139 | 39 |
+| Yaml | 9,622 | 48 | 140 | 39 |
 | Html | 591 | 0 | 55 | 12 |
 | Sql | 164 | 0 | 0 | 1 |
 
@@ -32,26 +32,26 @@ Total: **33,290** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.1` (2025-12-07)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 7,266 · **Forks**: 330 · **Open issues**: 446 · **Contributors**: 85
+- **Stars**: 7,265 · **Forks**: 330 · **Open issues**: 446 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 402 · **Open PRs**: 2 · **Closed issues**: 445 · **Open issues**: 1 · **Commits**: 2323
+- **Releases**: 44 · **Merged PRs**: 404 · **Open PRs**: 0 · **Closed issues**: 445 · **Open issues**: 1 · **Commits**: 2327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 14 | 2 | 9 | 0 | 21 |
-| last60d | 2026-10-12 | 0 | 24 | 2 | 16 | 0 | 35 |
-| 90d | 2026-09-12 | 0 | 24 | 2 | 16 | 0 | 35 |
-| last180d | 2026-06-14 | 0 | 31 | 2 | 20 | 0 | 47 |
-| 360d | 2025-12-16 | 0 | 35 | 2 | 22 | 0 | 55 |
-| last720d | 2024-12-21 | 2 | 81 | 2 | 40 | 0 | 202 |
+| 30d | 2026-11-12 | 0 | 15 | 0 | 9 | 0 | 23 |
+| last60d | 2026-10-13 | 0 | 26 | 0 | 16 | 0 | 37 |
+| 90d | 2026-09-13 | 0 | 26 | 0 | 16 | 0 | 37 |
+| last180d | 2026-06-15 | 0 | 33 | 0 | 20 | 0 | 49 |
+| 360d | 2025-12-17 | 0 | 37 | 0 | 22 | 0 | 57 |
+| last720d | 2024-12-22 | 2 | 83 | 0 | 40 | 0 | 206 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:31:36Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:51:18Z._

@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,271 · **Forks**: 330 · **Open issues**: 449 · **Contributors**: 85
+- **Stars**: 7,273 · **Forks**: 330 · **Open issues**: 449 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 404 · **Open PRs**: 1 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2327
+- **Releases**: 44 · **Merged PRs**: 404 · **Open PRs**: 2 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 13 | 1 | 11 | 1 | 21 |
-| last60d | 2026-10-21 | 0 | 25 | 1 | 17 | 1 | 37 |
-| 90d | 2026-09-21 | 0 | 26 | 1 | 18 | 1 | 37 |
-| last180d | 2026-06-23 | 0 | 33 | 1 | 19 | 1 | 49 |
-| 360d | 2025-12-25 | 0 | 37 | 1 | 24 | 1 | 57 |
-| last720d | 2024-12-30 | 2 | 81 | 1 | 42 | 1 | 204 |
+| 30d | 2026-11-21 | 0 | 13 | 2 | 11 | 1 | 11 |
+| last60d | 2026-10-22 | 0 | 25 | 2 | 17 | 1 | 36 |
+| 90d | 2026-09-22 | 0 | 26 | 2 | 18 | 1 | 37 |
+| last180d | 2026-06-24 | 0 | 33 | 2 | 19 | 1 | 47 |
+| 360d | 2025-12-26 | 0 | 37 | 2 | 24 | 1 | 57 |
+| last720d | 2024-12-31 | 2 | 81 | 2 | 42 | 1 | 204 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:22:32Z._

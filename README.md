@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 404 · **Open PRs**: 4 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2327
+- **Releases**: 44 · **Merged PRs**: 404 · **Open PRs**: 6 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 12 | 4 | 10 | 1 | 11 |
-| last60d | 2026-10-24 | 0 | 25 | 4 | 17 | 1 | 36 |
-| 90d | 2026-09-24 | 0 | 26 | 4 | 18 | 1 | 37 |
-| last180d | 2026-06-26 | 0 | 32 | 4 | 19 | 1 | 47 |
-| 360d | 2025-12-28 | 0 | 37 | 4 | 24 | 1 | 57 |
-| last720d | 2025-01-02 | 2 | 81 | 4 | 42 | 1 | 204 |
+| 30d | 2026-11-24 | 0 | 12 | 6 | 10 | 1 | 11 |
+| last60d | 2026-10-25 | 0 | 25 | 6 | 17 | 1 | 36 |
+| 90d | 2026-09-25 | 0 | 26 | 6 | 18 | 1 | 37 |
+| last180d | 2026-06-27 | 0 | 32 | 6 | 19 | 1 | 47 |
+| 360d | 2025-12-29 | 0 | 37 | 6 | 24 | 1 | 57 |
+| last720d | 2025-01-03 | 2 | 80 | 6 | 41 | 1 | 202 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:51:43Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:01:11Z._

@@ -46,39 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,277 · **Forks**: 332 · **Open issues**: 449 · **Contributors**: 87
+- **Stars**: 7,277 · **Forks**: 333 · **Open issues**: 449 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 406 · **Open PRs**: 4 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2331
+- **Releases**: 44 · **Merged PRs**: 406 · **Open PRs**: 5 · **Closed issues**: 447 · **Open issues**: 2 · **Commits**: 2331
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 8 | 4 | 4 | 1 | 13 |
-| last60d | 2026-10-26 | 0 | 27 | 4 | 17 | 1 | 38 |
-| 90d | 2026-09-26 | 0 | 28 | 4 | 18 | 1 | 39 |
-| last180d | 2026-06-28 | 0 | 34 | 4 | 19 | 1 | 49 |
-| 360d | 2025-12-30 | 0 | 39 | 4 | 24 | 1 | 59 |
-| last720d | 2025-01-04 | 2 | 82 | 4 | 41 | 1 | 204 |
-
-## Distribution status
-
-Reported by **112** distros on [repology.org](https://repology.org/project/buku). **26** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.1.1` | ✅ latest |
-| Debian 14 | `5.1.1` | ✅ latest |
-| Debian 13 | `4.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.8` | ⚠️ outdated |
-| Homebrew | `5.1` | ⚠️ outdated |
-| Fedora rawhide | `4.9` | ⚠️ outdated |
-| Nix unstable | `5.1.1` | ✅ latest |
-| Void | `5.1.1` | ✅ latest |
-| Alpine edge | `5.1.1` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 8 | 5 | 4 | 1 | 13 |
+| last60d | 2026-10-27 | 0 | 27 | 5 | 17 | 1 | 38 |
+| 90d | 2026-09-27 | 0 | 28 | 5 | 18 | 1 | 39 |
+| last180d | 2026-06-29 | 0 | 34 | 5 | 19 | 1 | 49 |
+| 360d | 2025-12-31 | 0 | 39 | 5 | 24 | 1 | 59 |
+| last720d | 2025-01-05 | 2 | 82 | 5 | 41 | 1 | 204 |
 
 ## Improve this data
 
@@ -89,4 +72,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:48:54Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:42:45Z._

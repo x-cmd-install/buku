@@ -14,13 +14,13 @@ x install buku
 
 ## Code insight
 
-Total: **33,445** lines of code across **87** files in the top 5 languages.
+Total: **33,551** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,256 | 665 | 2,007 | 27 |
+| Python | 12,296 | 665 | 2,020 | 27 |
 | JavaScript | 10,274 | 2,118 | 2,152 | 8 |
-| Yaml | 9,622 | 48 | 140 | 39 |
+| Yaml | 9,688 | 48 | 156 | 39 |
 | Html | 591 | 0 | 55 | 12 |
 | Sql | 164 | 0 | 0 | 1 |
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,279 · **Forks**: 339 · **Open issues**: 450 · **Contributors**: 91
+- **Stars**: 7,280 · **Forks**: 341 · **Open issues**: 450 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 415 · **Open PRs**: 16 · **Closed issues**: 448 · **Open issues**: 2 · **Commits**: 2349
+- **Releases**: 44 · **Merged PRs**: 418 · **Open PRs**: 15 · **Closed issues**: 449 · **Open issues**: 1 · **Commits**: 2355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 16 | 16 | 5 | 1 | 19 |
-| last60d | 2026-10-30 | 0 | 36 | 16 | 18 | 1 | 44 |
-| 90d | 2026-09-30 | 0 | 37 | 16 | 19 | 1 | 48 |
-| last180d | 2026-07-02 | 0 | 43 | 16 | 20 | 1 | 57 |
-| 360d | 2026-01-03 | 0 | 48 | 16 | 25 | 1 | 67 |
-| last720d | 2025-01-08 | 2 | 90 | 16 | 41 | 1 | 221 |
+| 30d | 2026-11-30 | 0 | 19 | 15 | 6 | 0 | 22 |
+| last60d | 2026-10-31 | 0 | 39 | 15 | 19 | 0 | 47 |
+| 90d | 2026-10-01 | 0 | 40 | 15 | 20 | 0 | 51 |
+| last180d | 2026-07-03 | 0 | 45 | 15 | 21 | 0 | 60 |
+| 360d | 2026-01-04 | 0 | 51 | 15 | 26 | 0 | 70 |
+| last720d | 2025-01-09 | 2 | 92 | 15 | 41 | 0 | 227 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:59:34Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:07:31Z._

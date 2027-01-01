@@ -14,11 +14,11 @@ x install buku
 
 ## Code insight
 
-Total: **33,551** lines of code across **87** files in the top 5 languages.
+Total: **33,565** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,296 | 665 | 2,020 | 27 |
+| Python | 12,310 | 665 | 2,024 | 27 |
 | JavaScript | 10,274 | 2,118 | 2,152 | 8 |
 | Yaml | 9,688 | 48 | 156 | 39 |
 | Html | 591 | 0 | 55 | 12 |
@@ -41,44 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.1` (2025-12-07)
-- **Last commit**: 2026-12-29
+- **Latest**: `v5.2` (2027-01-01)
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 7,279 · **Forks**: 343 · **Open issues**: 450 · **Contributors**: 92
+- **Stars**: 7,280 · **Forks**: 342 · **Open issues**: 450 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 418 · **Open PRs**: 17 · **Closed issues**: 449 · **Open issues**: 1 · **Commits**: 2355
+- **Releases**: 46 · **Merged PRs**: 418 · **Open PRs**: 18 · **Closed issues**: 449 · **Open issues**: 1 · **Commits**: 2358
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 18 | 17 | 6 | 0 | 22 |
-| last60d | 2026-11-01 | 0 | 39 | 17 | 19 | 0 | 47 |
-| 90d | 2026-10-02 | 0 | 40 | 17 | 20 | 0 | 51 |
-| last180d | 2026-07-04 | 0 | 45 | 17 | 20 | 0 | 60 |
-| 360d | 2026-01-05 | 0 | 51 | 17 | 26 | 0 | 70 |
-| last720d | 2025-01-10 | 2 | 92 | 17 | 41 | 0 | 226 |
-
-## Distribution status
-
-Reported by **113** distros on [repology.org](https://repology.org/project/buku). **27** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.1.1` | ✅ latest |
-| Debian 14 | `5.1.1` | ✅ latest |
-| Debian 13 | `4.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.8` | ⚠️ outdated |
-| Homebrew | `5.1` | ⚠️ outdated |
-| Fedora rawhide | `4.9` | ⚠️ outdated |
-| Nix unstable | `5.1.1` | ✅ latest |
-| Void | `5.1.1` | ✅ latest |
-| Alpine edge | `5.1.1` | ✅ latest |
+| 30d | 2026-12-02 | 2 | 18 | 18 | 6 | 0 | 25 |
+| last60d | 2026-11-02 | 2 | 39 | 18 | 16 | 0 | 50 |
+| 90d | 2026-10-03 | 2 | 40 | 18 | 20 | 0 | 54 |
+| last180d | 2026-07-05 | 2 | 45 | 18 | 20 | 0 | 63 |
+| 360d | 2026-01-06 | 2 | 51 | 18 | 26 | 0 | 73 |
+| last720d | 2025-01-11 | 4 | 92 | 18 | 41 | 0 | 229 |
 
 ## Improve this data
 
@@ -89,4 +72,4 @@ Install metadata for buku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:30Z._

@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jarun/buku/releases/268115877",
-  "assets_url": "https://api.github.com/repos/jarun/buku/releases/268115877/assets",
-  "upload_url": "https://uploads.github.com/repos/jarun/buku/releases/268115877/assets{?name,label}",
-  "html_url": "https://github.com/jarun/buku/releases/tag/v5.1",
-  "id": 268115877,
+  "url": "https://api.github.com/repos/jarun/buku/releases/506174467",
+  "assets_url": "https://api.github.com/repos/jarun/buku/releases/506174467/assets",
+  "upload_url": "https://uploads.github.com/repos/jarun/buku/releases/506174467/assets{?name,label}",
+  "html_url": "https://github.com/jarun/buku/releases/tag/v5.2",
+  "id": 506174467,
   "author": {
     "login": "jarun",
     "id": 5959286,
@@ -25,24 +25,24 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOArQQOM4P-x-l",
-  "tag_name": "v5.1",
+  "node_id": "RE_kwDOArQQOM4eK5wD",
+  "tag_name": "v5.2",
   "target_commitish": "master",
-  "name": "buku v5.1",
+  "name": "buku v5.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2025-12-07T15:03:00Z",
-  "updated_at": "2025-12-07T16:47:26Z",
-  "published_at": "2025-12-07T15:14:15Z",
+  "created_at": "2027-01-01T05:39:59Z",
+  "updated_at": "2027-01-01T06:18:53Z",
+  "published_at": "2027-01-01T05:52:18Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/jarun/buku/tarball/v5.1",
-  "zipball_url": "https://api.github.com/repos/jarun/buku/zipball/v5.1",
-  "body": "buku v5.1 release notes.\r\n\r\n- [x] auto-import from Brave Browser\r\n- [x] `amd64` docker image (will be built starting from next release)\r\n- [x] sorting bookmarks by absence/presence of a specific tag\r\n- [x] reordering all bookmarks in DB (based on specified sorting)\r\n- [x] support overriding default URI scheme for `browse()` (@meonkeys)\r\n- [x] include a `Sec-Fetch-Mode` header when fetching a webpage (in case the website admin cares about that)\r\n- [x] source: renaming main file to `buku.py` (which is the name it gets installed as)\r\n- [x] packaging: migrating from [`setup.py`](https://docs.python.org/3.11/install/index.html) to [`pyproject.toml`](https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html) (@branchvincent)\r\n- [x] packaging: [installing the manpage into `pipx` venv](https://pipx.pypa.io/stable/how-pipx-works/#manual-pages) (@branchvincent)\r\n- [x] Python: adding v3.14, removing v3.9\r\n- [x] API: improved BukuCrypt\r\n- [x] Bukuserver: Swagger-based interactive documentation for the web-API\r\n- [x] Bukuserver: option to change initial value of Fetch checkbox in Create Bookmark form\r\n- [x] Bukuserver: migrate from Bootstrap v3 to v4\r\n- [x] migrate to the upcoming flask-admin v2 (see #753) (@LeXofLeviafan)",
+  "tarball_url": "https://api.github.com/repos/jarun/buku/tarball/v5.2",
+  "zipball_url": "https://api.github.com/repos/jarun/buku/zipball/v5.2",
+  "body": "[buku](https://github.com/jarun/buku) v5.2 release notes.\r\n\r\n- [x] bukuserver: enforce read-only mode on mutating API requests                                                                                                      \r\n- [x] bukuserver: prevent fetching IP-based URLs unless explicitly permitted\r\n- [x] bukuserver: block open redirects in the bookmark swap endpoint\r\n- [x] bukuserver: mitigate Host header poisoning via `BUKUSERVER_SERVER_NAME`\r\n- [x] bukuserver: support switching the active database\r\n- [x] bukuserver: parse bookmark refresh thread counts as integers\r\n- [x] report SQLite write failures with exit status 1, even if later operations succeed\r\n- [x] return a nonzero status when export files cannot be opened\r\n- [x] handle database paths containing `#`, `%`, or other special characters\r\n- [x] preserve tag merges when imported records are rejected\r\n- [x] clear tags and comments when explicitly empty during updates\r\n- [x] import XBEL bookmarks without titles\r\n- [x] prefer Atom alternate links during import\r\n- [x] set titles, descriptions, and tags correctly across Atom/RSS/XBEL imports\r\n- [x] preserve descriptions in RSS/Atom export-import round trips\r\n- [x] escape titles, tags, and descriptions in HTML exports\r\n- [x] escape RSS/Atom titles and keep Markdown/org titles on one line\r\n- [x] preserve letters, Unicode numbers, `#`, and `%` in org-mode tags\r\n- [x] delay retries during update/dead checks\r\n- [x] do not wait for `Retry-After` when fetching pages\r\n- [x] initialize the fetch pool manager safely\r\n- [x] escape LIKE wildcards in deep and tag searches\r\n- [x] treat LIKE wildcards literally in `replace_tag`\r\n- [x] forward regex flags when building search tokens\r\n- [x] join unquoted multi-word `--stag` arguments and ignore empty terms\r\n- [x] optimize search, filtering, and reordering\r\n- [x] fix prompt copy and tag editing across pages and database switches\r\n- [x] fix adding/removing tags for a single prompt result\r\n- [x] fix interactive prompt sorting\r\n- [x] handle EOF and non-TTY input in the interactive prompt\r\n- [x] keep reverse-video escape sequences inside readline markers\r\n- [x] validate `BUKU_COLORS` to prevent startup errors\r\n- [x] find Windows `.cmd` editors on `PATH`\r\n- [x] add `--dead` to detect broken URLs\r\n- [x] add `--vacuum` to optimize instead of vacuuming after deletions\r\n- [x] auto-import from custom and multiple Firefox profiles\r\n- [x] import plaintext Chromium account bookmarks\r\n- [x] add `llms.txt` for LLM-readable project documentation\r\n- [x] support Python 3.15 and drop Python 3.10\r\n\r\n<p>\r\n<a href=\"https://github.com/sponsors/jarun\"><img src=\"https://img.shields.io/badge/sponsor-jarun-1eb0fc.svg\" alt=\"Sponsor\" /></a>\r\n</p>",
   "reactions": {
-    "url": "https://api.github.com/repos/jarun/buku/releases/268115877/reactions",
+    "url": "https://api.github.com/repos/jarun/buku/releases/506174467/reactions",
     "total_count": 2,
     "+1": 0,
     "-1": 0,
@@ -52,6 +52,5 @@
     "heart": 0,
     "rocket": 0,
     "eyes": 0
-  },
-  "mentions_count": 3
+  }
 }

@@ -7,7 +7,7 @@ about:
   latestVersion: "v5.2"
   latestRelease: "v5.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:39:07Z
+  collectedAt: 2027-01-02T05:56:02Z
 timeline:
   created: 2015-11-01
   lastCommit: 2027-01-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2027-01-01
   lastPrerelease: 
 popularity:
-  star: 7280
+  star: 7281
   watcher: 74
   fork: 342
   release: 46
@@ -35,7 +35,7 @@ language:
 totalBytes: 655733
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 18
     openPR: 18
@@ -43,15 +43,15 @@ recent:
     openIssue: 0
     commit: 25
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 39
+    mergedPR: 37
     openPR: 18
     closedIssue: 16
     openIssue: 0
     commit: 50
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 40
     openPR: 18
@@ -59,7 +59,7 @@ recent:
     openIssue: 0
     commit: 54
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 45
     openPR: 18
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 63
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 2
     mergedPR: 51
     openPR: 18
@@ -75,13 +75,13 @@ recent:
     openIssue: 0
     commit: 73
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 4
     mergedPR: 92
     openPR: 18
     closedIssue: 41
     openIssue: 0
-    commit: 229
+    commit: 228
 total:
   release: 46
   mergedPR: 418
@@ -91,7 +91,7 @@ total:
   commit: 2358
 ---
 path: /home/runner/.x-repo/github.com/jarun/buku
-collectedAt: 2027-01-01T06:39:09Z
+collectedAt: 2027-01-02T05:56:03Z
 loc:
   Python:
     code: 12310
